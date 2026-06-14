@@ -1,0 +1,15 @@
+ADBMS(P)
+1.Write a PL/sql trigger to prevent inserting marks greater than 100 in the students table.
+code.1.Table creation:-------- CREATE TABLE students (
+    student_id NUMBER ,
+    student_name VARCHAR2(50),
+    marks NUMBER
+    );
+    2. Insert:------------INSERT INTO students VALUES (1, 'Nirali', 85);
+INSERT INTO students VALUES (2, 'Riya', 92);
+INSERT INTO students VALUES (3, 'Amit', 76);
+INSERT INTO students VALUES (4, 'Karan', 64);
+INSERT INTO students VALUES (5, 'Sneha', 99);
+
+3.Check Inserted Data
+SELECT * FROM students;

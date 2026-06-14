@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Smart Resume Analyzer</h2>
+
+    {% if error %}
+        <p style="color:red">{{ error }}</p>
+    {% endif %}
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <input type="file" name="resume">
+
+        <textarea name="job_desc" rows="5" placeholder="Paste Job Description"></textarea>
+
+        <button type="submit">Analyze Resume</button>
+
+    </form>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3>{{ score }}</h3>
+            <p>ATS Score</p>
+        </div>
+
+        <div class="card">
+            <h3>{{ matched_skills|length }}</h3>
+            <p>Matched</p>
+        </div>
+
+        <div class="card">
+            <h3>{{ missing_skills|length }}</h3>
+            <p>Missing</p>
+        </div>
+
+    </div>
+
+    <div class="row">
+
+        <div class="col">
+            <h3>Matched Skills</h3>
+            <ul>
+                {% for s in matched_skills %}
+                <li>{{ s }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="col">
+            <h3>Missing Skills</h3>
+            <ul>
+                {% for s in missing_skills %}
+                <li>{{ s }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="col">
+            <h3>Suggestions</h3>
+            <ul>
+                {% for s in suggestions %}
+                <li>{{ s }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+    </div>
+
+    <a href="/history">History</a>
+    <a href="/graph">Graph</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container (responsive) */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="file"],
+textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e40af;
+    transform: scale(1.02);
+}
+
+/* Score */
+h4 {
+    text-align: center;
+    color: #16a34a;
+    margin-top: 20px;
+}
+
+/* Stats cards */
+.stats {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 150px;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin: 0;
+    color: #2563eb;
+    font-size: 22px;
+}
+
+.card p {
+    margin: 5px 0 0;
+    color: #6b7280;
+}
+
+/* 3 columns */
+.row {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.col {
+    flex: 1;
+    min-width: 200px;
+    background: #f9fafb;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+/* Headings */
+h5 {
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+/* Lists */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 6px 0;
+    font-size: 14px;
+}
+
+/* Colors */
+.text-success {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.text-danger {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.text-primary {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* History button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 14px;
+    background: #111827;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #000;
+    transform: scale(1.05);
+}
